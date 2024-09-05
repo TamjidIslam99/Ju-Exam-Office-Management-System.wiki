@@ -10,5 +10,8 @@
 
 |       Action                       |   Members         |   Deadline   |                 
 |------------------------------------|-------------------|--------------|
-| Documentation Tool: JavaDoc        | Content Cell      |
-| Documentation Tool: JSDoc          | Content Cell      |
+| Documentation Tool: JSDoc          |        SM,KN      |  12-09-2024  |
+| Documentation Tool: Sphinx         |        AM,KN      |  12-09-2024  |
+| Coding Standard 1                  |        FO         |  12-09-2024  |
+| Coding Standard 2                  |        MA         |  12-09-2024  |
+| Coding Standard 3                  |        TI         |  12-09-2024  |
