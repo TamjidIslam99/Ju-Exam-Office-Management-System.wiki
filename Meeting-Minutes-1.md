@@ -7,3 +7,8 @@
 * Python language and Django framework will be used for our project.
 * We have decided to research on 3 documentation tools: JavaDoc, JSDoc and Sphinx.
 # Actions
+
+|       Action                       |   Members         |   Deadline   |                 
+|------------------------------------|-------------------|--------------|
+| Documentation Tool: JavaDoc        | Content Cell      |
+| Documentation Tool: JSDoc          | Content Cell      |
