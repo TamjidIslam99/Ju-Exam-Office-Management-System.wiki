@@ -1,1 +1,1 @@
-# Meeting Chair and Note Taker
+# Date Time and Platform
