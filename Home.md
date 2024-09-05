@@ -1,6 +1,6 @@
 Welcome to the Ju-Exam-Office-Management-System wiki!
 
-<<<<<<< HEAD
+
 1. User Login Flow
 •	Event: A user (student, department, or exam controller office) logs into the system.
 •	Steps:
@@ -82,7 +82,7 @@ o	Images: Notification icons, pop-up alerts.
 o	Sounds: Different tones for critical and non-critical alerts.
 This system needs strong role-based access controls, automated validations for each workflow, and robust data management to ensure that exam operations run smoothly
 
-=======
+
 1. Team and Title Details:
 
 Our team name is JU_Six_Wizards. Our team members are:
@@ -110,10 +110,8 @@ Department can give exam schedule to the exam office
   4.4 Manage Students Screen
   4.5 Manage Exams Screen
   4.6 Notification System
-<<<<<<< HEAD
->>>>>>> b7f86cbaa5e140f66b87146442def147113c2e3c
-=======
+
 
   
 [[images/images.jpg]]
->>>>>>> a33be56321910d4201b9b4ed8b0d07240f88039f
+[[Resources/Images/jucse.jpg]]
