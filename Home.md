@@ -110,4 +110,10 @@ Department can give exam schedule to the exam office
   4.4 Manage Students Screen
   4.5 Manage Exams Screen
   4.6 Notification System
+<<<<<<< HEAD
 >>>>>>> b7f86cbaa5e140f66b87146442def147113c2e3c
+=======
+
+  
+[[images/images.jpg]]
+>>>>>>> a33be56321910d4201b9b4ed8b0d07240f88039f
