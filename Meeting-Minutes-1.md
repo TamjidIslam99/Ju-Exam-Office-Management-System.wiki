@@ -15,3 +15,4 @@
 | Coding Standard 1                  |        FO         |  12-09-2024  |
 | Coding Standard 2                  |        MA         |  12-09-2024  |
 | Coding Standard 3                  |        TI         |  12-09-2024  |
+[[Resources/Images/meeting_minutes_01.png]]
