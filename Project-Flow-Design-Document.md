@@ -24,3 +24,23 @@ The design is clean, professional, and user-friendly, featuring an intuitive lay
 
 ### Audio Style:
 The system includes subtle notification sounds to alert users of important updates, such as registration confirmations or changes in exam schedules, enhancing the overall user experience without being disruptive.
+
+# 6. Assets
+
+To ensure the proper functionality of the system, the following assets are required:
+
+## Image Assets
+- **UI Images**: Visual assets for user interface elements.
+
+## Audio Assets
+- **Error Notification Sounds**: Audio cues for alerting users to incorrect data entries.
+
+## Databases
+- **Student Database**: Contains detailed records of student information.
+- **Teacher Database**: Stores comprehensive information about teaching staff.
+- **Exam Committee Database**: Maintains records of exam committee members.
+- **Tutorial Marks Database**: Records marks for tutorials for each session, categorized by department.
+- **Final Exam Marks Database**: Stores marks for final exams for each session, categorized by department.
+- **User Privileges Database**: Maintains information about users authorized to set exam committee members.
+
+
