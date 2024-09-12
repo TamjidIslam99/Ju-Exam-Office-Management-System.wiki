@@ -28,6 +28,12 @@ The system includes subtle notification sounds to alert users of important updat
 
 [[Resources/Images/floww-01.png]]
 
+# 4. User Interface
+
+A student login at a university website typically grants access to various online resources, such as course materials, grades, student information, library resources, campus communications, and student organizations. Students usually need to provide their username and password, which are given upon enrollment, to access these services.
+
+[[Resources/Images/login-01.png]]
+
 # 5. Usage
 
 ## Dashboard Overview
