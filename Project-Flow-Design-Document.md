@@ -12,8 +12,7 @@
 ### Project Name:
 `JU Exam Office Management System`
 
-# 2. Overview of the project
-
+# 2. Overview of the Project
 The "JU Exam Office Management System" is designed to automate the exam-related processes at JU (Jahangirnagar University). The system aims to manage exam schedules, students' exam registrations, result publishing, providing marksheets and certificates and many more. This digital solution reduces manual errors and enhances the efficiency of exam office operations.
 
 ### Target Platform:
@@ -29,6 +28,57 @@ The system includes subtle notification sounds to alert users of important updat
 
 [[Resources/Images/floww-01.png]]
 
+# 5. Usage
+
+## Dashboard Overview
+When users first visit the website, they are greeted by a comprehensive dashboard. The dashboard offers quick access to the following sections:
+- **About**: Learn more about the platform.
+- **Registration**: Sign up for an account.
+- **Login**: Access different roles (Admin, Teacher, Student, Department).
+- **Notice**: View important announcements.
+- **Result**: See published exam results.
+- **Faculty**: View faculty-related information.
+
+## Viewing Results
+- **Step 1**: From the dashboard, click on the **Result** option.
+- **Step 2**: A list of recently published results will be displayed.
+- **Step 3**: Select any result to view its PDF. You can download the result directly from this page.
+
+
+## Logging In
+- **Step 1**: From the dashboard, click on **Login**.
+- **Step 2**: You will be presented with four login options:
+  - **Admin**
+  - **Teacher**
+  - **Student**
+  - **Department**
+- **Step 3**: Select the appropriate role.
+
+### Student Login
+- **Step 4**: If you choose **Student**, you will be directed to the student login page.
+- **Step 5**: Enter your **Registration Number** and **Password**.
+- **Step 6**: Click **Login** to proceed.
+
+## Student Dashboard
+Once logged in as a student, you will see the following options:
+
+### View Results
+- **Step 1**: Click on **View Results** to check your academic performance.
+- **Step 2**: The system will display your semester-wise or yearly results.
+
+### Exam Registration
+- **Step 1**: Navigate to **Exam Registration**.
+- **Step 2**: Select the exam you wish to register for.
+- **Step 3**: A registration form will pop up.
+- **Step 4**: Fill out the form with necessary details and click **Submit** to complete the registration.
+
+### Apply for Certificate
+- **Step 1**: Select **Apply for Certificate** from the student dashboard.
+- **Step 2**: Fill out the application form and submit it.
+
+### Apply for Grade Sheet
+- **Step 1**: Choose **Apply for Grade Sheet** from the student dashboard.
+- **Step 2**: Fill out the application form and submit it.
 
 # 6. Assets
 
