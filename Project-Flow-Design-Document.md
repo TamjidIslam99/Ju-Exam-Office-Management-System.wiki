@@ -25,7 +25,7 @@ The design is clean, professional, and user-friendly, featuring an intuitive lay
 ### Audio Style:
 The system includes subtle notification sounds to alert users of important updates, such as registration confirmations or changes in exam schedules, enhancing the overall user experience without being disruptive.
 
-#Usage
+# 5. Usage
 
 ## Dashboard Overview
 When users first visit the website, they are greeted by a comprehensive dashboard. The dashboard offers quick access to the following sections:
