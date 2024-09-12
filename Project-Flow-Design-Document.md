@@ -25,6 +25,11 @@ The design is clean, professional, and user-friendly, featuring an intuitive lay
 ### Audio Style:
 The system includes subtle notification sounds to alert users of important updates, such as registration confirmations or changes in exam schedules, enhancing the overall user experience without being disruptive.
 
+# 3. Project Flow Screens and Flow
+
+[[Resources/Images/floww-01.png]]
+
+
 # 6. Assets
 
 To ensure the proper functionality of the system, the following assets are required:
