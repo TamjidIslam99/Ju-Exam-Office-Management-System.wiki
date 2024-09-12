@@ -12,7 +12,7 @@
 ### Project Name:
 `JU Exam Office Management System`
 
-# 2.Overview of the Project
+# 2. Overview of the Project
 The "JU Exam Office Management System" is designed to automate the exam-related processes at JU (Jahangirnagar University). The system aims to manage exam schedules, students' exam registrations, result publishing, providing marksheets and certificates and many more. This digital solution reduces manual errors and enhances the efficiency of exam office operations.
 
 ### Target Platform:
