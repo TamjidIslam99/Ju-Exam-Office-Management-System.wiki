@@ -82,10 +82,6 @@ Once logged in as a student, you will see the following options:
 - **Step 1**: Choose **Apply for Grade Sheet**.
 - **Step 2**: Submit a request to obtain your official grade sheet.
 
-### Profile Management
-- **Step 1**: Click on **Profile** to view and update your personal details.
-- **Step 2**: You can edit contact information and manage your account settings.
-
 # 6. Assets
 
 To ensure the proper functionality of the system, the following assets are required:
