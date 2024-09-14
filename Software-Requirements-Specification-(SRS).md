@@ -98,3 +98,103 @@ The software aligns with the institution’s broader goals of enhancing operatio
 * **Analysis**: Incomplete billing criteria; missed exceptions.
 * **Design**: Inaccurate billing calculations; lack of transparency.
 * **Implementation**: Billing errors; missed payments due to task tracking issues.
+
+# 2. Overall Description
+## 2.1 User Classes and Characteristics
+
+### Admin (Exam Controller):
+The Exam Controller holds the highest level of authority within the system, granting them full control over all operations, manage user roles and permissions. With access to all features and functionalities, the Exam Controller oversees the entire exam management process, ensuring smooth operation and compliance with institutional policies.
+### Department:
+Responsible for managing departmental exam processes, such as coordinating with exam committee, teachers and students. Submit exam-related documents (syllabus, question papers, etc.). Track and manage departmental student progress. Facilitate communication between teachers, students and the exam office.
+### Teacher:
+Ensures smooth exam execution and oversees exam policies and procedures. Review and approve exam schedules, question papers, and marking schemes. Manage and oversee grading and result finalization. Address and resolve any examination-related disputes or issues.
+### Students:
+Students interact with the system primarily for academic purposes. They utilize the platform for online exam registration, where they can browse available exams, select their desired subjects, and complete the registration process efficiently. Students can access their exam results through the system, making it a comprehensive tool for managing their academic journey.
+
+## 2.2 User Needs
+### Students
+1. Students need a user-friendly interface to easily register for upcoming examinations. This includes provide exam schedule in time and notify exam registration deadline.
+2. Students require a simple interface to apply for grade sheets.
+3. Students require a straightforward interface to apply for certificates.
+4. Students need an intuitive interface to view their results for a specific year or semester.
+5. Students need a convenient interface to check the exam schedule for a particular year or semester.
+### Teachers
+1. Teachers should be able to easily accept invitations to serve as an exam committee member or chairman.
+2. Exam committee members need a platform to submit in-course marks, final marks, and exam schedules for a specific course and semester.
+3. The exam committee chairman should be able to provide the list of first, second, and third examiners, along with the question setter and moderator, for each course in a given semester or year.
+### Department
+1. Departments should have a convenient method to submit exam committee lists to the exam office.
+### Exam Office Representative
+1. Exam office representatives need an efficient platform to publish results for a particular year or semester.
+2. Exam office representatives need a system to manage exam materials effectively.
+3. Exam office representatives need a platform to organize and manage answer scripts.
+4. Exam office representatives need a platform to manage teacher remuneration.
+5. Exam office representatives need a platform to manage student applications for grade sheets and certificates.
+6. Exam office representatives need a platform to manage student registrations for upcoming exams.
+
+## 2.3 Operating Environment
+### Hardware Requirements:
+* **Desktops/Laptops**: Intel Core i3 processor or equivalent model , 4GB RAM, 128GB SSD or higher.
+* **Mobile Devices/Tablets**: Android (running Android 8.0 or above), iOS (iPhone 6S or above).
+### Software Components and Applications
+* Google Chrome (Latest Stable Version)
+* Microsoft Edge (Latest Stable Version)
+* Mozilla Firefox (Latest Stable Version)
+* Safari (Latest Stable Version)
+### Operating Systems
+* Windows 7(64-bit) or higher
+* Linux (Ubuntu 20.04 LTS / CentOS 8) or higher
+* MacOS 12+
+* Mobile: iOS 13 or above, Android 8.0 or above
+### Database Compatibility
+* MySQL 8.0
+* PostgreSQL 13
+* MongoDB (version 4)
+### Network Environment
+* Reliable high-speed internet connectivity for remote access.
+## 2.4 Constraints
+### Budget and Resource Constraint
+* Limited budget for acquiring and maintaining infrastructure (servers, databases, etc.).
+* Limited human resources for development, testing, and maintenance.
+* Constraints on licensing costs for any third-party tools or software components.
+
+### Time Constraints
+* System must be operational before the next exam cycle.
+* Deadlines for features like registration, schedule publishing, and result announcement must align with academic timelines.
+* Limited time for testing and bug-fixing phases due to tight academic schedules.
+
+### Integration with Existing Systems
+* Must integrate seamlessly with existing university systems (e.g., student information systems, finance, and attendance tracking).
+* Compatibility with existing authentication and access control systems to ensure secure data exchange.
+
+### Data Security and Privacy Constraint
+* Must comply with data privacy regulations (e.g., FERPA, GDPR).
+* Ensure security for sensitive data like student records, exam materials, and results through encryption and secure access controls.
+
+### Scalability and Performance Constraint
+* The system should scale to handle a large number of users during peak times (e.g., exam registration, result publication).
+* Ensure minimal downtime, especially during critical periods like exam registration and result viewing.
+
+### User Accessibility Constraint
+* System must be accessible to all students, including physically disabled students, and comply with accessibility standards.
+* Provide mobile-friendly and cross-platform access.
+
+## 2.5 Assumptions
+1. Users (exam office representative, department, student, and teacher) will not be able
+to access the system without an active internet connection.
+2. Users are expected to possess basic computer literacy and have access to the internet.
+3. All users are assumed to know how to connect to the internet and navigate to the
+system's website.
+4. The system will undergo rigorous testing and quality assurance processes to ensure
+functionality, reliability, and security.
+5. Users are expected to adhere to ethical and academic integrity standards while using the
+system for exam-related activities.
+6. It is assumed that the exam office representative, department, and teachers will
+promptly update the system’s database to reflect any changes necessary for conducting
+exam-related activities.
+7. Students are expected to regularly check the system for published exam schedules and
+results.
+8. Teachers are assumed to send exam marks to the exam committee chairman promptly,
+who will forward them to the exam office representative for processing.
+9. The exam office representative will be responsible for tracking all registered
+examinees and ensuring that the database is regularly updated and maintained.
