@@ -37,3 +37,64 @@ The primary purpose of the product is to improve the accuracy, efficiency, and t
 
 ### Goals:
 The software aligns with the institution’s broader goals of enhancing operational efficiency, improving the student experience, and ensuring data security. By automating exam processes, the institution can allocate resources more effectively, reduce administrative workload, and focus on providing quality education.
+
+## Risk Definition
+1. **Exam Registration for a Particular Semester or Year**
+* **Analysis**: Incomplete understanding of registration workflows; missed edge cases.
+* **Design**: Poor UI and data validation; registration errors.
+* **Implementation**: System performance issues; security vulnerabilities.
+
+2. **Publishing Exam Schedule by the Exam Office**
+* **Analysis**: Miscommunication with departments; missing holidays.
+* **Design**:: Inefficient scheduling algorithm; inflexibility for updates.
+* **Implementation**: Bugs in scheduling tools; system crashes during data updates.
+
+3. **Publishing Results**
+**Analysis**: Undefined review process; no mechanism for contesting results.
+* **Design**: Scalability issues; inadequate security.
+* **Implementation**: Calculation errors; slow performance during peak access.
+
+4. **Viewing the Published Results**
+**Analysis**: Misinterpretation of detail level; unclear navigation.
+* **Design**: Non-intuitive UI; slow result retrieval.
+* **Implementation**: Query errors; downtime during heavy traffic.
+
+5. **Applying for Marksheet**
+**Analysis**: Misunderstanding the application process.
+* **Design**: Poor UI for document submission.
+* **Implementation**: Processing failures; lack of document validation.
+
+6. **Applying for Certificates**
+**Analysis**: Unclear certificate types and processing times.
+* **Design**: Poor workflow design leading to confusion.
+* **Implementation**: Errors in certificate generation; delays in tracking.
+
+7. **Managing Exam Materials**
+**Analysis**: Incomplete capture of material types and workflows.
+* **Design**: Poor material management and access control.
+* **Implementation**: Data loss during uploads; version control errors.
+
+8. **Preparing Exam Calendar**
+**Analysis**: Missing input from departments; overlooked dependencies.
+* **Design**: Rigid calendar design; inefficient scheduling algorithms.
+* **Implementation**: Bugs in scheduling; failure to notify about changes.
+   
+9. **Approval Applications for Physically Disabled and Sick Students**
+**Analysis**: Misunderstanding the approval process.
+* **Design**: Complicated application process; poor system integration.
+* **Implementation**: Approval delays; incorrect processing of applications.
+
+10. **Tracking Teachers' and Students' Attendance During Exams**
+**Analysis**: Incomplete tracking process definition; overlooked edge cases.
+* **Design**: Faulty check-in system; lack of data validation.
+* **Implementation**: System failures; inaccurate attendance reporting.
+
+11. **Managing Answer scripts for Exams**
+**Analysis**: Incomplete understanding of script tracking; missing lifecycle details.
+* **Design**: Poor physical script tracking; weak grading system integration.
+* **Implementation**: Errors in script tracking; delays in digital script processing.
+
+12. **Teachers' Billing for Exam-Related Tasks**
+**Analysis**: Incomplete billing criteria; missed exceptions.
+* **Design**: Inaccurate billing calculations; lack of transparency.
+* **Implementation**: Billing errors; missed payments due to task tracking issues.
