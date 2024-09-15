@@ -250,7 +250,42 @@ Students fill up a registration form with required details such as select course
 8. The payment process fails, preventing the student from finalizing the registration.
 9. Upon successful payment, the system fails to send a confirmation message, generate an admit card, or send a confirmation notification via email.
 
+---
 
+### 3.1.8 Manage Exam Materials
+
+**As an Exam Office Representative,**  
+I want to manage exam materials so that I can ensure answer scripts and other essential supplies are provided in exam halls on time.
+
+#### Success:
+
+1. The Exam Office Representatives are allowed to effectively maintain a real-time inventory of exam materials, tracking answer scripts quantity and other essential supplies.
+
+   
+2. The system monitors stock levels of answer scripts and generates an alert when the stock falls below the predefined threshold.
+    	2.1 The threshold is dynamically adjusted based on historical data, reflecting the average number of students per semester or year.
+
+3. The system accurately estimates the number of answer scripts required for upcoming exams, using both current registration data and number of valid students.
+
+4. The system sends timely automated reminders to the Exam Office Representative with details of the number of answer scripts needed for each course of a particular year or semester.
+
+5. The Exam Office Representative  tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
+      5.1The system raises alerts for any discrepancies in the distribution process.
+
+
+6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
+
+#### Failure:
+
+1. The Exam Office Representative is unable to maintain a real-time inventory of exam materials, causing errors in tracking the quantity of answer scripts and other supplies.
+
+2. The system does not generate an alert when the stock of answer scripts falls below the threshold, or the threshold is incorrectly adjusted, leading to potential shortages.
+
+3. Automated reminders are not sent in time, or incorrect details are provided in the reminders, leading to insufficient materials for scheduled exams.
+
+4.  The tracking of answer scripts distributed to exam halls fails, resulting in discrepancies in the number of scripts delivered.
+
+5. The Exam Office Representative fails to record the details of issued materials, making it difficult for the Exam Office Representative to audit or refer to past data.
 ---
 
 ## 3.2 Non-functional Requirements
