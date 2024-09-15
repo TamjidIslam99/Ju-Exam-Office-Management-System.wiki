@@ -198,3 +198,8 @@ results.
 who will forward them to the exam office representative for processing.
 9. The exam office representative will be responsible for tracking all registered
 examinees and ensuring that the database is regularly updated and maintained.
+
+# 3. Requirements
+## 3.1 Functional Requirements
+
+## 3.2 Non-functional Requirements
