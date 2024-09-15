@@ -263,14 +263,14 @@ I want to manage exam materials so that I can ensure answer scripts and other es
 
    
 2. The system monitors stock levels of answer scripts and generates an alert when the stock falls below the predefined threshold.
-    	2.1 The threshold is dynamically adjusted based on historical data, reflecting the average number of students per semester or year.
+    - 2.1 The threshold is dynamically adjusted based on historical data, reflecting the average number of students per semester or year.
 
 3. The system accurately estimates the number of answer scripts required for upcoming exams, using both current registration data and number of valid students.
 
 4. The system sends timely automated reminders to the Exam Office Representative with details of the number of answer scripts needed for each course of a particular year or semester.
 
 5. The Exam Office Representative  tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
-      5.1The system raises alerts for any discrepancies in the distribution process.
+     - 5.1 The system raises alerts for any discrepancies in the distribution process.
 
 
 6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
