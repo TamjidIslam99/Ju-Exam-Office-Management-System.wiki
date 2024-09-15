@@ -223,11 +223,11 @@ Students fill up a registration form with required details such as select course
 	* **Retake Students form fill-up:**
 Students fill up a registration form with required details such as select courses which they will give retake exam and the rest of the form will auto fill up from existing student data.
 
-5. The student fills out a registration form with required details, such as selecting courses for retake exams. The rest of the form is auto-filled with existing student data.
+5. The form is submitted from the regular students or retake students and the system verifies the student's eligibility based on hall clearance, library clearance, selection of 50% of courses or if that student has been expelled from the university or not.
 
-6. The system verifies the student's eligibility based on hall clearance, library clearance, selection of at least 50% of courses, and whether the student has been expelled from the university.
+6. After successful verification, the student will be provided with available payment methods.
 
-7. After successful verification, the student is provided with available payment methods to complete the registration.
+7. The student completes payment through the selected payment method, and the registration is finalized.
 
 8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
 
@@ -235,17 +235,21 @@ Students fill up a registration form with required details such as select course
 
 #### Failure:
 
-1. The student is unable to view or retrieve the list of upcoming exams for their department or institute, and no information is displayed.
+1. The students fail to view and retrieve the list of upcoming exams of a particular department or institute and no upcoming exam’s information is displayed.
 
-2. The system fails to display relevant upcoming exam details such as schedules or registration timelines, or provides incorrect information.
+2. The system does not display relevant upcoming exam details like schedules or registration timelines, or provides incorrect information.
 
-3. The system does not display available exams for registration, preventing the student from selecting the desired exam.
+3. The system fails to display available exams for registration, preventing the student from selecting the desired exam.
 
 4. The form submission process fails, or the system does not auto-fill the required fields, resulting in incomplete submissions.
 
-5. The registration form is rejected due to failure in the verification process, such as missing hall clearance, library clearance, incomplete course selection, or the student being expelled from the university.
+5. The submitted registration form is rejected due to failure in the verification process (e.g., missing hall clearance, library clearance, incomplete course selection, or expelled from the university).
 
-6. If hall and library clearance are completed by the student, but the hall office or library has not updated this information in their database, the system will reject the registration.
+6. If hall clearance and library clearance are done by the students but the hall office or Library  didn’t update  these clearance information in their database then the system will also reject their registration process saying hall clearance or library clearance are not updated till the deadline of exam registration . If the deadline of exam registration is crossed and the student is still unregistered then that student will be requested to contact the exam office onsite to resolve his/her problem.
+7. The student is unable to proceed with registration because payment methods are not displayed after verification.
+8. The payment process fails, preventing the student from finalizing the registration.
+9. Upon successful payment, the system fails to send a confirmation message, generate an admit card, or send a confirmation notification via email.
+
 
 ---
 
