@@ -208,7 +208,6 @@ examinees and ensuring that the database is regularly updated and maintained.
 I want to register for upcoming exams of a particular year or semester  
 so that I can give exams.
 
----
 
 #### Success:
 
@@ -232,7 +231,7 @@ Students fill up a registration form with required details such as select course
 
 8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
 
----
+
 
 #### Failure:
 
@@ -247,6 +246,8 @@ Students fill up a registration form with required details such as select course
 5. The registration form is rejected due to failure in the verification process, such as missing hall clearance, library clearance, incomplete course selection, or the student being expelled from the university.
 
 6. If hall and library clearance are completed by the student, but the hall office or library has not updated this information in their database, the system will reject the registration.
+
+---
 
 ## 3.2 Non-functional Requirements
 1. The system can be halted for maintenance from 10 pm to 8 am if needed.
