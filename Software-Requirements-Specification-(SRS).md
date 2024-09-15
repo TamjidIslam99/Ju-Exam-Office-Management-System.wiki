@@ -202,7 +202,7 @@ examinees and ensuring that the database is regularly updated and maintained.
 # 3. Requirements
 ## 3.1 Functional Requirements
 
-### 3.1.1 Register for Upcoming Exam
+### 3.1.2 Register for Upcoming Exam
 
 **As a student**,  
 I want to register for upcoming exams of a particular year or semester  
