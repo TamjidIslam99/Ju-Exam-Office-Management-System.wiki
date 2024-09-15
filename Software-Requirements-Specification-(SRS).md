@@ -206,7 +206,7 @@ examinees and ensuring that the database is regularly updated and maintained.
 
 **As a student**,  
 I want to register for upcoming exams of a particular year or semester  
-so that I can give exams.
+so that I can participate in exams.
 
 
 ####   Success:
@@ -218,10 +218,10 @@ so that I can give exams.
 3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
 
 4. The student fills out the registration form based on,
-	- Regular Students form fill-up:
+	* **Regular Students form fill-up:**
 Students fill up a registration form with required details such as select courses which they will give regular exam and the rest of the form will auto fill up from existing student data.
-	- Retake Students form fill-up:
- Students fill up a registration form with required details such as select courses which they will give retake exam and the rest of the form will auto fill up from existing student data.
+	* **Retake Students form fill-up:**
+Students fill up a registration form with required details such as select courses which they will give retake exam and the rest of the form will auto fill up from existing student data.
 
 5. The student fills out a registration form with required details, such as selecting courses for retake exams. The rest of the form is auto-filled with existing student data.
 
