@@ -202,6 +202,52 @@ examinees and ensuring that the database is regularly updated and maintained.
 # 3. Requirements
 ## 3.1 Functional Requirements
 
+### 3.1.1 Register for Upcoming Exam
+
+**As a student**,  
+I want to register for upcoming exams of a particular year or semester  
+so that I can give exams.
+
+---
+
+#### Success:
+
+1. The system provides a list of upcoming exams based on the student’s department or institute.
+   
+2. The student is able to view all relevant details of the upcoming exams, including exam schedules and registration timelines (start and end dates).
+
+3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
+
+4. The student fills out the registration form based on,
+	- Regular Students form fill-up:
+Students fill up a registration form with required details such as select courses which they will give regular exam and the rest of the form will auto fill up from existing student data.
+	- Retake Students form fill-up:
+ Students fill up a registration form with required details such as select courses which they will give retake exam and the rest of the form will auto fill up from existing student data.
+
+5. The student fills out a registration form with required details, such as selecting courses for retake exams. The rest of the form is auto-filled with existing student data.
+
+6. The system verifies the student's eligibility based on hall clearance, library clearance, selection of at least 50% of courses, and whether the student has been expelled from the university.
+
+7. After successful verification, the student is provided with available payment methods to complete the registration.
+
+8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
+
+---
+
+#### Failure:
+
+1. The student is unable to view or retrieve the list of upcoming exams for their department or institute, and no information is displayed.
+
+2. The system fails to display relevant upcoming exam details such as schedules or registration timelines, or provides incorrect information.
+
+3. The system does not display available exams for registration, preventing the student from selecting the desired exam.
+
+4. The form submission process fails, or the system does not auto-fill the required fields, resulting in incomplete submissions.
+
+5. The registration form is rejected due to failure in the verification process, such as missing hall clearance, library clearance, incomplete course selection, or the student being expelled from the university.
+
+6. If hall and library clearance are completed by the student, but the hall office or library has not updated this information in their database, the system will reject the registration.
+
 ## 3.2 Non-functional Requirements
 1. The system can be halted for maintenance from 10 pm to 8 am if needed.
 2. The system will send notification if the number of examinees and answer sheet don’t match
