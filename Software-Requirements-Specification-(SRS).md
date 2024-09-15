@@ -213,7 +213,7 @@ so that I can participate in exams.
 
 1. The system provides a list of upcoming exams based on the student’s department or institute.
    
-2. The student is able to view all relevant details of the upcoming exams, including exam schedules and registration timelines (start and end dates).
+2. The students are able to view all the relevant details of each upcoming exam, including exam schedules and registration timelines (start and end dates).
 
 3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
 
