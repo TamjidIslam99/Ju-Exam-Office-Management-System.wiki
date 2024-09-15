@@ -203,3 +203,21 @@ examinees and ensuring that the database is regularly updated and maintained.
 ## 3.1 Functional Requirements
 
 ## 3.2 Non-functional Requirements
+1. The system can be halted for maintenance from 10 pm to 8 am if needed.
+2. The system will send notification if the number of examinees and answer sheet don’t match
+3.The system will handle conflicts and overlapping exam schedules.
+4. The system will show current time and date.
+5. The system will show countdown timer for upcoming exam registration.
+6. The system will ensure that the exam office will send exam materials 
+7. There will be Frequently Asked Questions (FAQ) with the answers in the system for the users.
+8. The system will have fast response time for system operations and data retrieval and will minimize response times for critical operations.
+9. The system will be scalable to handle simultaneous user requests and growing data volume.
+10. The system will provide high availability with minimal server downtime.
+11.The system will have backup and recovery mechanisms to ensure data integrity.
+12. The system will ensure secured user authentication and access control mechanisms. 
+13. The system will ensure encryption of sensitive data in transition and in storage. 
+14. The system will ensure protection against unauthorized access, data breaches, and system vulnerabilities.
+15. The system will be compatible with different operating systems, web browsers, and devices. 
+16. The system can be integrated with other larger systems and databases using standard protocols.
+17. Modular and well-structured codebase for ease of maintenance and future enhancements.
+18.The system will ensure optimized system performance to handle large user loads efficiently. 
