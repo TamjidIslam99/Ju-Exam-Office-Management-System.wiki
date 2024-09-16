@@ -284,11 +284,11 @@ examinees and ensuring that the database is regularly updated and maintained.
 3. After selecting an exam, the student will be provided with a form to claim the marksheet for that particular exam.
 4. The form will automatically populate with the student’s necessary information, including student ID, registration number, name, session, and department. The student will need to manually fill out additional fields including contact information, purpose of claim, and a digital signature.
 5. After submitting the form, the system will verify the submitted form and check if the student meets the criteria for obtaining the marksheet.
-   - (a) If verification is successful, the system will show payment methods to the student.
-   - (b) If verification is unsuccessful, the system will show a message indicating that the student is not eligible to receive the marksheet. The message will state the cause of the failure.
+   - If verification is successful, the system will show payment methods to the student.
+   - If verification is unsuccessful, the system will show a message indicating that the student is not eligible to receive the marksheet. The message will state the cause of the failure.
 6. A valid student will then select a suitable payment method and complete the payment to complete the process of claiming the marksheet.
-   - (a) Upon successful payment, the system will confirm the transaction and provide a unique token to the student and will notify them to collect the marksheet on a specified date.
-   - (b) If the payment is unsuccessful, the system will send a message to repeat the process of payment.
+   - Upon successful payment, the system will confirm the transaction and provide a unique token to the student and will notify them to collect the marksheet on a specified date.
+   - If the payment is unsuccessful, the system will send a message to repeat the process of payment.
 7. The student collects the marksheet on the specified date by showing the token, and the marksheet is issued to that student.
 ---
 ### 3.1.6 Apply for Certificate
