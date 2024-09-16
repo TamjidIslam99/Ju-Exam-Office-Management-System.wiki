@@ -291,7 +291,7 @@ examinees and ensuring that the database is regularly updated and maintained.
    - If verification is unsuccessful, the system will show a message indicating that the student is not eligible to receive the marksheet. The message will state the cause of the failure.
 6. A valid student will then select a suitable payment method and complete the payment to complete the process of claiming the marksheet.
    - Upon successful payment, the system will confirm the transaction and provide a unique token to the student and will notify them to collect the marksheet on a specified date.
-   - If the payment is unsuccessful, the system will send a message to repeat the process of payment.
+   - If the payment is unsuccessful, the system will display a message to the student indicating that the transaction has failed and will prompt them to retry the payment. The message will include details such as the possible reasons for failure (e.g., insufficient funds, incorrect payment details, or network issues).
 7. The student collects the marksheet on the specified date by showing the token, and the marksheet is issued to that student.
 ---
 ### 3.1.6 Apply for Certificate
