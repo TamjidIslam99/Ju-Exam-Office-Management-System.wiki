@@ -247,6 +247,62 @@ examinees and ensuring that the database is regularly updated and maintained.
 8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
 
 ---
+### 3.1.3 Publish Result
+
+**As an exam office representative, I want to create and manage exam results for students, so that we can ensure accurate and timely reporting of their performance.**
+
+## Confirmation:
+1. The exam office selects the exam for which results need to be entered for publishing.
+2. The system allows the administrator to input individual student results or upload results in bulk (e.g., via CSV or Excel).
+3. The system validates the entered results, checking for completeness, acceptable score ranges, and duplicate entries.
+4. If the difference between 1st and 2nd examiner marks is within the threshold value, the system averages the marks from both.
+5. If the difference exceeds the threshold, the system flags the student’s answer script for review by a 3rd examiner.
+6. After receiving the 3rd examiner’s marks, the system averages the marks with the closest mark given by the 1st and 2nd examiners.
+7. The system checks the attendance sheet to ensure marks are present for all attendees and no absent students are marked.
+8. The exam officer reviews the results summary, makes any necessary adjustments, and finalizes the results.
+9. The system compares faculty-created results with system-generated results and checks for anomalies, prompting for human intervention if needed.
+10. The exam office publishes the finalized results and maintains a record for future reference.
+---
+### 3.1.4 View Result
+
+**As a student, I want to view my result of a particular semester or year so that I can know about my current result.**
+
+## Confirmation:
+1. After successfully authenticating, students will request to view their results for a particular semester or year.
+2. Students will provide their respective department, year, and semester to access the results.
+3. Students can view the overall batch result, which shows only the CGPA of all students, or their personal result, which includes the course-wise results.
+4. For viewing personal results, students will provide their registration number and specify the type of exam (regular or retake).
+5. Students will have the option to print their results for further use.
+---
+### 3.1.5 Apply for Marksheet
+
+**As a student, I want to apply for my mark sheet so that I can receive an official document reflecting my academic performance.**
+
+## Confirmation:
+1. After entering the system, the student will see a section named "Apply for Marksheet".
+2. After using the "Apply for Marksheet" option, the student will see a list of exams for which the results have already been published.
+3. After selecting an exam, the student will be provided with a form to claim the marksheet for that particular exam.
+4. The form will automatically populate with the student’s necessary information, including student ID, registration number, name, session, and department. The student will need to manually fill out additional fields including contact information, purpose of claim, and a digital signature.
+5. After submitting the form, the system will verify the submitted form and check if the student meets the criteria for obtaining the marksheet.
+   - (a) If verification is successful, the system will show payment methods to the student.
+   - (b) If verification is unsuccessful, the system will show a message indicating that the student is not eligible to receive the marksheet. The message will state the cause of the failure.
+6. A valid student will then select a suitable payment method and complete the payment to complete the process of claiming the marksheet.
+   - (a) Upon successful payment, the system will confirm the transaction and provide a unique token to the student and will notify them to collect the marksheet on a specified date.
+   - (b) If the payment is unsuccessful, the system will send a message to repeat the process of payment.
+7. The student collects the marksheet on the specified date by showing the token, and the marksheet is issued to that student.
+---
+### 3.1.6 Apply for Certificate
+
+**As a student, I want to apply for a certificate for a particular degree (e.g., Honours’, Regular Masters’, Professional Masters’, PhD) so that I can receive official documentation of my academic achievements.**
+
+## Confirmation:
+1. The student submits a request to withdraw a certificate for a particular degree to the exam office.
+2. The exam office provides the student with a form listing the degrees for which results have already been published.
+3. The student completes the form by selecting the appropriate degree and submits it to the exam office.
+4. The student selects a suitable payment method and completes the payment for the certificate.
+5. Upon successful payment, the system or exam office confirms the transaction and provides a unique token to the student and notifies them to collect the certificate on a specified date.
+6. The student collects the certificate on the specified date by showing the token, and the certificate is issued accurately reflecting the degree and student details.
+
 
 ## 3.2 Non-functional Requirements
 1. The system can be halted for maintenance from 10 pm to 8 am if needed.
