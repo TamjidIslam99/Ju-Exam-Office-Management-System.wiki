@@ -302,6 +302,95 @@ examinees and ensuring that the database is regularly updated and maintained.
 4. The student selects a suitable payment method and completes the payment for the certificate.
 5. Upon successful payment, the system or exam office confirms the transaction and provides a unique token to the student and notifies them to collect the certificate on a specified date.
 6. The student collects the certificate on the specified date by showing the token, and the certificate is issued accurately reflecting the degree and student details.
+---
+### 3.1.7 Remunerate Teachers
+
+**As an exam office representative, I want to create bills for teachers according to their work so that they can take their remuneration.**
+
+## Confirmation:
+1. The exam office will receive the list of exam committee members, question setters, question modulators, question translators, invigilators, and examiners (1st, 2nd, and 3rd) for each course of a particular year from the departments/institutes.
+2. The exam office will receive the marksheets of tutorial exams for different courses from the exam committee.
+3. The exam office will verify invigilators based on the attendance taken during the exams.
+4. The exam office will create bills for teachers according to their work and send them to the accounts section.
+
+---
+### 3.1.8 Manage Exam Materials
+
+**As an Exam Office Representative, I want to manage exam materials so that I can ensure answer scripts and other essential supplies are provided in exam halls on time.**
+
+## Confirmation:
+1. The Exam Office Representatives are allowed to effectively maintain a real-time inventory of exam materials, tracking answer scripts quantity and other essential supplies.
+2. The system monitors stock levels of answer scripts and generates an alert when the stock falls below the predefined threshold.
+   - The threshold is dynamically adjusted based on historical data, reflecting the average number of students per semester or year.
+3. The system accurately estimates the number of answer scripts required for upcoming exams, using both current registration data and number of valid students.
+4. The system sends timely automated reminders to the Exam Office Representative with details of the number of answer scripts needed for each course of a particular year or semester.
+5. The Exam Office Representative tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
+   - The system raises alerts for any discrepancies in the distribution process.
+6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
+---
+### 3.1.9 Publish Exam Calendar
+
+**As an Exam Office representative, I want to create and manage an exam calendar so that departments can plan their final exams within designated time frames.**
+
+## Confirmation:
+1. The exam office successfully initiates the preparation of the exam calendar for the academic year.
+2. The exam office accurately distinguishes between semester and yearly systems, assigning appropriate time frames:
+   - For semester systems: Allocates 4 months for classes and activities, and 2 months for final exams, ensuring the academic year totals 12 months.
+   - For yearly systems: Allocates 9 months for classes and activities, and 3 months for final exams, ensuring the academic year totals 12 months.
+3. The exam office clearly defines the time frames for final exams but does not include details of other academic activities.
+4. The exam calendar is prepared in line with the specified guidelines and time frames for each system.
+5. The exam office submits the prepared calendar to the Pro Vice Chancellor of the Education section. The Pro Vice Chancellor reviews and approves the calendar without requiring significant revisions.
+6. Upon approval, the exam office distributes the calendar to all departments in a timely manner.
+7. The exam office sends a notification to all departments informing them of the new exam calendar and its guidelines.
+8. The approved calendar is published in the public notice section, making it accessible to students, faculty, and staff.
+9. Departments follow the calendar as outlined, and the final exams are conducted within the designated time frames.
+---
+### 3.1.10 Manage Answer Scripts
+
+**As an exam office representative, I want to manage the answer scripts of students during the exam evaluation process, so that we can ensure a streamlined, accurate, and secure process for grading.**
+
+## Confirmation:
+1. The exam office can select the exam for which answer scripts need to be managed.
+   - A list of students who have attended the exam, along with their corresponding answer script details (exam roll, Department, Session), is provided.
+   - The exam office will hand over answer scripts to examiners (1st, 2nd, and 3rd examiners) and track their status.
+2. The exam office processes the grading of all answer scripts within the defined time frame.
+   - If the evaluation is incomplete or delayed, automated reminders are sent to the examiners.
+   - The exam office logs which examiner evaluates each script and records their respective marks.
+3. Discrepancies between examiners’ grading are notified.
+   - If the difference between the 1st and 2nd examiner’s marks exceeds a predefined threshold, the script is flagged for a 3rd examiner.
+   - The 3rd examiner’s marks are compared to those from the 1st and 2nd examiners, and the marks are averaged with the closest value.
+   - The exam office tracks flags and discrepancies for reporting purposes.
+4. The exam office reviews the evaluation status to ensure all answer scripts have been processed.
+   - The exam office checks the attendance list to ensure every student’s answer script is accounted for.
+   - If any student’s answer script is missing or there are mismatches, follow-up actions are taken.
+5. The exam office finalizes the management of answer scripts after all scripts have been evaluated and marked appropriately.
+   - The status of each answer script is updated to "Evaluated" once the final grades are recorded.
+   - The exam office archives the answer script records for future reference or audits.
+---
+### 3.1.11 Track Students’ and Teachers’ Attendance During Exam
+
+**As an exam office representative, I want to track and record the attendance of both students and teachers during exams, so that I can confirm the attendance of a student in the exam and process remuneration for the teachers accordingly.**
+
+## Confirmation:
+1. During the exam, an exam office officer will distribute a sheet to each student, where they will provide their exam code, answer script number, course code, course title, and the date of the exam.
+2. The officer will also distribute a separate sheet to the teachers involved, where they will record their names and roles for that specific exam.
+3. The officer will ensure that all students present in the exam have filled out the attendance sheet and confirm the same for the teachers.
+4. The exam office will cross-check the information to ensure that the answer scripts match the details provided by the students.
+5. After verifying the data, the exam office representative will record the information in the system post-exam, with all necessary details.
+6. These attendance records will assist the exam office in verifying student participation in case of any disputes or issues.
+7. The collected attendance of the invigilators will also facilitate bill generation to remunerate the teachers.
+8. The system will automatically generate detailed statistics on exam participation, providing the total number of students registered for the exam, the number of students who attended, and the number of absentees. Additionally, it will offer insights such as the percentage of attendance and absence, helping the exam office quickly analyze participation trends.
+---
+### 3.1.12 Approve Application for Physically Disabled and Sick Students
+
+**As a physically disabled or sick student, I want to apply for a scriber or sick-bed so that I can participate in the exams.**
+
+## Confirmation:
+1. After successful authentication, a student fills and submits an exam application form, including a request for a scriber or sick-bed along with the necessary medical documents.
+2. The Exam Office receives and reviews the application and documents provided by the student.
+3. If the Exam Office determines that the student needs a scriber or sick-bed based on the documents, it sends a notification to the department to appoint a scriber or manage a sick-bed for the student.
+4. The student receives a notification confirming the approval of their application.
+5. The department appoints a scriber or manages a sick-bed for the student, ensuring they can participate in the exams.
 
 
 ## 3.2 Non-functional Requirements
