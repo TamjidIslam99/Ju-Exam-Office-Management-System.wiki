@@ -202,53 +202,29 @@ examinees and ensuring that the database is regularly updated and maintained.
 # 3. Requirements
 ## 3.1 Functional Requirements
 
-### 3.1.2 Register for Upcoming Exam
+### 3.1.1 Publish Exam Schedule
 
-**As a student**,  
-I want to register for upcoming exams of a particular year or semester  
-so that I can participate in exams.
+**As an Exam Office representative, I want to input and publish exam schedules from different exam committees of particular departments, so that students, faculty, and staff can view, access and plan accordingly for upcoming exams.**
 
-
-####   Success:
-
-1. The system provides a list of upcoming exams based on the student’s department or institute.
-   
-2. The students are able to view all the relevant details of each upcoming exam, including exam schedules and registration timelines (start and end dates).
-
-3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
-
-4. The student fills out the registration form based on,
-	* **Regular Students form fill-up:**
-Students fill up a registration form with required details such as select courses which they will give regular exam and the rest of the form will auto fill up from existing student data.
-	* **Retake Students form fill-up:**
-Students fill up a registration form with required details such as select courses which they will give retake exam and the rest of the form will auto fill up from existing student data.
-
-5. The form is submitted from the regular students or retake students and the system verifies the student's eligibility based on hall clearance, library clearance, selection of 50% of courses or if that student has been expelled from the university or not.
-
-6. After successful verification, the student will be provided with available payment methods.
-
-7. The student completes payment through the selected payment method, and the registration is finalized.
-
-8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
-
-
-
-#### Failure:
-
-1. The students fail to view and retrieve the list of upcoming exams of a particular department or institute and no upcoming exam’s information is displayed.
-
-2. The system does not display relevant upcoming exam details like schedules or registration timelines, or provides incorrect information.
-
-3. The system fails to display available exams for registration, preventing the student from selecting the desired exam.
-
-4. The form submission process fails, or the system does not auto-fill the required fields, resulting in incomplete submissions.
-
-5. The submitted registration form is rejected due to failure in the verification process (e.g., missing hall clearance, library clearance, incomplete course selection, or expelled from the university).
-
-6. If hall clearance and library clearance are done by the students but the hall office or Library  didn’t update  these clearance information in their database then the system will also reject their registration process saying hall clearance or library clearance are not updated till the deadline of exam registration . If the deadline of exam registration is crossed and the student is still unregistered then that student will be requested to contact the exam office onsite to resolve his/her problem.
-7. The student is unable to proceed with registration because payment methods are not displayed after verification.
-8. The payment process fails, preventing the student from finalizing the registration.
-9. Upon successful payment, the system fails to send a confirmation message, generate an admit card, or send a confirmation notification via email.
+## Confirmation:
+1. Exam office will have a notification from an exam committee of a particular department who wants to send an exam schedule.
+2. The exam office will allow the exam committee of a particular department to input the following details for each exam:
+   - Exam batch
+   - Session of the batch
+   - Exam date for each course
+   - Invigilator and examiners’ names for each course
+   - Question creator, moderator, and translator details
+3. The exam office will store the input data from the department in an exam schedule table:
+   - (a) The exam office receives all the data from the department.
+   - (b) The exam office opens their exam table and inputs the newly received schedule.
+   - (c) After completing the input, the exam office creates a schedule for the particular department for that particular exam.
+4. The exam office will allow the publication of the exam schedule in a user-friendly format.
+5. The exam office sends a copy of the published schedule to the respective departments and the specific students of that department.
+6. The exam office also notifies departments about the deadline for publishing results according to university rules.
+7. The exam office is notified by the exam committee of a particular department to change a particular exam date.
+8. The exam office changes the date in their exam table.
+9. The exam office sends a copy of the modified schedule to the department.
+10. The exam office will publish the modified exam schedule.
 
 ---
 
