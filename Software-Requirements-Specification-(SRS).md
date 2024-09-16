@@ -215,9 +215,9 @@ examinees and ensuring that the database is regularly updated and maintained.
    - Invigilator and examiners’ names for each course
    - Question creator, moderator, and translator details
 3. The exam office will store the input data from the department in an exam schedule table:
-   - (a) The exam office receives all the data from the department.
-   - (b) The exam office opens their exam table and inputs the newly received schedule.
-   - (c) After completing the input, the exam office creates a schedule for the particular department for that particular exam.
+   - The exam office receives all the data from the department.
+   - The exam office opens their exam table and inputs the newly received schedule.
+   - After completing the input, the exam office creates a schedule for the particular department for that particular exam.
 4. The exam office will allow the publication of the exam schedule in a user-friendly format.
 5. The exam office sends a copy of the published schedule to the respective departments and the specific students of that department.
 6. The exam office also notifies departments about the deadline for publishing results according to university rules.
