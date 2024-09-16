@@ -412,3 +412,7 @@ examinees and ensuring that the database is regularly updated and maintained.
 16. The system can be integrated with other larger systems and databases using standard protocols.
 17. Modular and well-structured codebase for ease of maintenance and future enhancements.
 18. The system will ensure optimized system performance to handle large user loads efficiently. 
+
+
+
+[[Resources/PDF/SRS.pdf]]
