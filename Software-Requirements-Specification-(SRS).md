@@ -228,40 +228,24 @@ examinees and ensuring that the database is regularly updated and maintained.
 
 ---
 
-### 3.1.8 Manage Exam Materials
+### 3.1.2 Register for Upcoming Exam
 
-**As an Exam Office Representative,**  
-I want to manage exam materials so that I can ensure answer scripts and other essential supplies are provided in exam halls on time.
+**As a student, I want to register for upcoming exams of a particular year or semester so that I can give exams.**
 
-#### Success:
+## Confirmation:
+1. The system provides a list of upcoming exams based on the student’s department or institute.
+2. The student is able to view all the relevant details of the upcoming exams, including exam schedules and registration timelines (Start and End dates).
+3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
+4. The student fills out the registration form based on:
+   - Regular Students form fill-up: Students fill up a registration form with required details such as selecting courses for regular exams, and the rest of the form will auto-fill from existing student data.
+   - Retake Students form fill-up: Students fill up a registration form with required details such as selecting courses for retake exams, and the rest of the form will auto-fill from existing student data.
+5. The form is submitted by the regular students or retake students, and the system verifies the student’s eligibility based on hall clearance, library clearance, selection of 50% of courses, or if the student has been expelled from the university.
+   - The submitted registration form is rejected due to failure in the verification process (e.g., missing hall clearance, library clearance, incomplete course selection, or expulsion from the university).
+   - If hall clearance and library clearance are done by the students but the hall office or library didn’t update these clearance information in their database, then the system will also reject their registration process, stating that hall clearance or library clearance is not updated until the exam registration deadline. If the deadline for exam registration is missed and the student is still unregistered, the student will be requested to contact the exam office on-site to resolve the issue.
+6. After successful verification, the student will be provided with available payment methods.
+7. The student completes payment through the selected payment method, and the registration is finalized.
+8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
 
-1. The Exam Office Representatives are allowed to effectively maintain a real-time inventory of exam materials, tracking answer scripts quantity and other essential supplies.
-
-   
-2. The system monitors stock levels of answer scripts and generates an alert when the stock falls below the predefined threshold.
-    - 2.1 The threshold is dynamically adjusted based on historical data, reflecting the average number of students per semester or year.
-
-3. The system accurately estimates the number of answer scripts required for upcoming exams, using both current registration data and number of valid students.
-
-4. The system sends timely automated reminders to the Exam Office Representative with details of the number of answer scripts needed for each course of a particular year or semester.
-
-5. The Exam Office Representative  tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
-     - 5.1 The system raises alerts for any discrepancies in the distribution process.
-
-
-6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
-
-#### Failure:
-
-1. The Exam Office Representative is unable to maintain a real-time inventory of exam materials, causing errors in tracking the quantity of answer scripts and other supplies.
-
-2. The system does not generate an alert when the stock of answer scripts falls below the threshold, or the threshold is incorrectly adjusted, leading to potential shortages.
-
-3. Automated reminders are not sent in time, or incorrect details are provided in the reminders, leading to insufficient materials for scheduled exams.
-
-4.  The tracking of answer scripts distributed to exam halls fails, resulting in discrepancies in the number of scripts delivered.
-
-5. The Exam Office Representative fails to record the details of issued materials, making it difficult for the Exam Office Representative to audit or refer to past data.
 ---
 
 ## 3.2 Non-functional Requirements
