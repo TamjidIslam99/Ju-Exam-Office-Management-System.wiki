@@ -230,21 +230,24 @@ examinees and ensuring that the database is regularly updated and maintained.
 
 ### 3.1.2 Register for Upcoming Exam
 
-**As a student, I want to register for upcoming exams of a particular year or semester so that I can give exams.**
+**As a student, I want to register for upcoming exams of a particular year or semester so that I can participate in the exam.**
 
 ## Confirmation:
 1. The system provides a list of upcoming exams based on the student’s department or institute.
 2. The student is able to view all the relevant details of the upcoming exams, including exam schedules and registration timelines (Start and End dates).
 3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
 4. The student fills out the registration form based on:
-   - Regular Students form fill-up: Students fill up a registration form with required details such as selecting courses for regular exams, and the rest of the form will auto-fill from existing student data.
-   - Retake Students form fill-up: Students fill up a registration form with required details such as selecting courses for retake exams, and the rest of the form will auto-fill from existing student data.
-5. The form is submitted by the regular students or retake students, and the system verifies the student’s eligibility based on hall clearance, library clearance, selection of 50% of courses, or if the student has been expelled from the university.
-   - The submitted registration form is rejected due to failure in the verification process (e.g., missing hall clearance, library clearance, incomplete course selection, or expulsion from the university).
-   - If hall clearance and library clearance are done by the students but the hall office or library didn’t update these clearance information in their database, then the system will also reject their registration process, stating that hall clearance or library clearance is not updated until the exam registration deadline. If the deadline for exam registration is missed and the student is still unregistered, the student will be requested to contact the exam office on-site to resolve the issue.
-6. After successful verification, the student will be provided with available payment methods.
-7. The student completes payment through the selected payment method, and the registration is finalized.
-8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
+   -  **Regular Students form fill-up:** Students fill up a registration form with required details such as selecting courses for regular exams, and the rest of the form will auto-fill from existing student data.
+   - **Retake Students form fill-up:** Students fill up a registration form with required details such as selecting courses for retake exams, and the rest of the form will auto-fill from existing student data.
+5. The completed form is submitted by the regular students or retake students for verification.
+6.  The  submitted form is verified to ensure the student is eligible for the exam or not for both regular and retake students. 
+      - **Verification criteria** such as "Hall clearance", "Library clearance", "If that student has been expelled from the university, "Selection of 50% course" must be considered.  
+7. If verification is successful, the students are provided with available payment methods for registration.
+8.  If verification is unsuccessful, the system displays the student's ineligibility, specifying the reasons clearly.
+    - **Special Case:**  If hall clearance and library clearance are done by the students but the hall office or Library  didn’t update  these clearance information in their database then the system will also reject their registration process saying hall clearance or library clearance are not updated till the deadline of exam registration . If the deadline of exam registration is crossed and the student is still unregistered then that student will be requested to contact the exam office onsite to resolve his/her problem.
+9. Eligible students complete the registration payment through their chosen payment method. If payment is successful, the registration is finalized. 
+10. Upon successful payment, the system displays a confirmation message to the students, generates the admit card, and sends a confirmation notification via email.
+11. Upon unsuccessful payment, the system redirect the payment process again saying "unsuccessful payment try again".
 
 ---
 ### 3.1.3 Publish Result
