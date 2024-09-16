@@ -330,6 +330,8 @@ examinees and ensuring that the database is regularly updated and maintained.
 5. The Exam Office Representative tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
    - The system raises alerts for any discrepancies in the distribution process.
 6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
+7. The system will support emergency reordering in case of unexpected shortages to prevent any delays in exams.
+
 ---
 ### 3.1.9 Publish Exam Calendar
 
