@@ -1,4 +1,3 @@
-# Documentation Generator Tool: Sphinx
 
 ## What is Sphinx?
 
