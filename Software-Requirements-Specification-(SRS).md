@@ -1,6 +1,7 @@
 # 1. Introduction
 ## 1.1 Purpose
-The purpose of this project is to develop an online based examination management system that streamlines the entire exam process, from user authentication to exam scheduling, exam registration, exam materials management, result creation, Remunerate teachers and many more. The system aims to provide a user-friendly and efficient platform for Exam Controllers, Exam officers, Faculty members and Students to manage and participate in exams seamlessly. The project’s main goal is to make a hassle free digitalized system and save the time and efforts of students, teachers and exam officers connected to the system.
+The purpose of this project is to develop an online based examination management system that streamlines the entire exam process, from user authentication to exam scheduling, exam registration, exam materials management, result creation, Remunerate teachers and many more. The system aims to provide a user-friendly and efficient platform for Exam Controllers, Exam officers, Faculty members and Students to manage and participate in exams seamlessly.
+The project’s main goal is to make a hassle free digitalized system and save the time and efforts of students, teachers and exam officers connected to the system.
 ## 1.2 Intended Audience
 ### Exam Office Representative:
 The exam office representative has comprehensive control over the exam office system. They are responsible for publishing exam results, providing registration forms for student exam enrollment, and posting the defined exam schedules on the website's homepage. Additionally, the exam office representative oversees teacher remuneration, distributes exam materials, and monitors the attendance of both students and teachers. The exam office representative holds full authority over the system's operations.
@@ -230,21 +231,24 @@ examinees and ensuring that the database is regularly updated and maintained.
 
 ### 3.1.2 Register for Upcoming Exam
 
-**As a student, I want to register for upcoming exams of a particular year or semester so that I can give exams.**
+**As a student, I want to register for upcoming exams of a particular year or semester so that I can participate in the exam.**
 
 ## Confirmation:
 1. The system provides a list of upcoming exams based on the student’s department or institute.
 2. The student is able to view all the relevant details of the upcoming exams, including exam schedules and registration timelines (Start and End dates).
 3. The system displays available exams for registration, and the student identifies the exam for which they need to register.
 4. The student fills out the registration form based on:
-   - Regular Students form fill-up: Students fill up a registration form with required details such as selecting courses for regular exams, and the rest of the form will auto-fill from existing student data.
-   - Retake Students form fill-up: Students fill up a registration form with required details such as selecting courses for retake exams, and the rest of the form will auto-fill from existing student data.
-5. The form is submitted by the regular students or retake students, and the system verifies the student’s eligibility based on hall clearance, library clearance, selection of 50% of courses, or if the student has been expelled from the university.
-   - The submitted registration form is rejected due to failure in the verification process (e.g., missing hall clearance, library clearance, incomplete course selection, or expulsion from the university).
-   - If hall clearance and library clearance are done by the students but the hall office or library didn’t update these clearance information in their database, then the system will also reject their registration process, stating that hall clearance or library clearance is not updated until the exam registration deadline. If the deadline for exam registration is missed and the student is still unregistered, the student will be requested to contact the exam office on-site to resolve the issue.
-6. After successful verification, the student will be provided with available payment methods.
-7. The student completes payment through the selected payment method, and the registration is finalized.
-8. Upon successful payment, the system displays a confirmation message, generates the admit card, and sends a confirmation notification via email.
+   -  **Regular Students form fill-up:** Students fill up a registration form with required details such as selecting courses for regular exams, and the rest of the form will auto-fill from existing student data.
+   - **Retake Students form fill-up:** Students fill up a registration form with required details such as selecting courses for retake exams, and the rest of the form will auto-fill from existing student data.
+5. The completed form is submitted by the regular students or retake students for verification.
+6.  The  submitted form is verified to ensure the student is eligible for the exam or not for both regular and retake students. 
+      - **Verification criteria** such as "Hall clearance", "Library clearance", "If that student has been expelled from the university, "Selection of 50% course" must be considered.  
+7. If verification is successful, the students are provided with available payment methods for registration.
+8.  If verification is unsuccessful, the system displays the student's ineligibility, specifying the reasons clearly.
+    - **Special Case:**  If hall clearance and library clearance are done by the students but the hall office or Library  didn’t update  these clearance information in their database then the system will also reject their registration process saying hall clearance or library clearance are not updated till the deadline of exam registration . If the deadline of exam registration is crossed and the student is still unregistered then that student will be requested to contact the exam office onsite to resolve his/her problem.
+9. Eligible students complete the registration payment through their chosen payment method. If payment is successful, the registration is finalized. 
+10. Upon successful payment, the system displays a confirmation message to the students, generates the admit card, and sends a confirmation notification via email.
+11. Upon unsuccessful payment, the system redirect the payment process again saying "unsuccessful payment try again".
 
 ---
 ### 3.1.3 Publish Result
@@ -288,7 +292,7 @@ examinees and ensuring that the database is regularly updated and maintained.
    - If verification is unsuccessful, the system will show a message indicating that the student is not eligible to receive the marksheet. The message will state the cause of the failure.
 6. A valid student will then select a suitable payment method and complete the payment to complete the process of claiming the marksheet.
    - Upon successful payment, the system will confirm the transaction and provide a unique token to the student and will notify them to collect the marksheet on a specified date.
-   - If the payment is unsuccessful, the system will send a message to repeat the process of payment.
+   - If the payment is unsuccessful, the system will display a message to the student indicating that the transaction has failed and will prompt them to retry the payment. The message will include details such as the possible reasons for failure (e.g., insufficient funds, incorrect payment details, or network issues).
 7. The student collects the marksheet on the specified date by showing the token, and the marksheet is issued to that student.
 ---
 ### 3.1.6 Apply for Certificate
@@ -327,6 +331,8 @@ examinees and ensuring that the database is regularly updated and maintained.
 5. The Exam Office Representative tracks the distribution of answer scripts to exam halls and ensures the correct quantity is delivered to each location before the exam starts.
    - The system raises alerts for any discrepancies in the distribution process.
 6. The Exam Office Representative records all issued materials for each exam session, and the data is stored for auditing and future reference.
+7. The system will support emergency reordering in case of unexpected shortages to prevent any delays in exams.
+
 ---
 ### 3.1.9 Publish Exam Calendar
 
