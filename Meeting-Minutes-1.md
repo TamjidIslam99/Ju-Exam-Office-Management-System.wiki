@@ -5,16 +5,16 @@
 # Decisions
 * We have done 6 user stories(Need to revise) and we'll make 6 more user stories for our project.
 * Python language and Django framework will be used for our project.
-* We have decided to research on 3 documentation tools: JavaDoc, JSDoc and Sphinx.
+* We have decided to research on 3 documentation tools: MkDocs, PDoc and Sphinx.
 # Actions
 
 |       Action                       |   Members         |   Deadline   |                 
 |------------------------------------|-------------------|--------------|
-| Documentation Tool: JSDoc          |        SM,KN      |  12-09-2024  |
-| Documentation Tool: Sphinx         |        AM,KN      |  12-09-2024  |
-| Coding Standard 1                  |        FO         |  12-09-2024  |
-| Coding Standard 2                  |        MA         |  12-09-2024  |
-| Coding Standard 3                  |        TI         |  12-09-2024  |
+| Documentation Tool: PDoc           |        SM         |  12-09-2024  |
+| Documentation Tool: Sphinx         |        KN         |  12-09-2024  |
+| Documentation Tool: MkDocs         |        AM         |  12-09-2024  |
+| Coding Standard 1                  |        MA,TI      |  12-09-2024  |
+| Coding Standard 2                  |        FO         |  12-09-2024  |
 
 
  [[Resources/Images/meeting_minutes_01.png]]
