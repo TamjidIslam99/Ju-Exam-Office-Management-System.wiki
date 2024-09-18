@@ -10,9 +10,9 @@
 
 |       Action                       |   Members         |   Deadline   |                 
 |------------------------------------|-------------------|--------------|
-| Documentation Tool: PDoc           |        SM         |  12-09-2024  |
+| Documentation Tool: PDoc           |        AM         |  12-09-2024  |
 | Documentation Tool: Sphinx         |        KN         |  12-09-2024  |
-| Documentation Tool: MkDocs         |        AM         |  12-09-2024  |
+| Documentation Tool: MkDocs         |        SM         |  12-09-2024  |
 | Coding Standard 1                  |        MA,TI      |  12-09-2024  |
 | Coding Standard 2                  |        FO         |  12-09-2024  |
 
