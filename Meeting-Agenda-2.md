@@ -7,7 +7,7 @@
 * Everyone should know how to use Git, GitHub wikis.
 * Allocated team members should be knowledgeable about various architectural patterns and identify the most suitable and efficient architectural pattern for our project.
 # Decisions Needed
-* Choosing a framework for our project.
+* Choosing a documentation tool for our project.
 * Choosing the Coding Standard for our project.
 * Choosing the Architectural Pattern for our project.
 # General Items
