@@ -7,4 +7,4 @@
 [![Documentation Tools](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/CS.jpg)](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/PDF/Documentation%20Tool-Sphinx(Nahid).pdf)
 
 # Architectural Pattern
-[![Architectural Pattern](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/AP.jpg)](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/PDF/Documentation%20Tool-Sphinx(Nahid).pdf)
+[![Architectural Pattern](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/AP.jpg)](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/tree/main/Resources/PDF)
