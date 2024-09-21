@@ -8,3 +8,5 @@
 
 # Architectural Pattern
 [![Architectural Pattern](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/AP.jpg)](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/PDF/Architectural%20Pattern%20for%20Django.pdf)
+# Database Schema
+[![Database Schema](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/AP.jpg)]
