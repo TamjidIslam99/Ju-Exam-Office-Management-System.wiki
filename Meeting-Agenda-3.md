@@ -1,5 +1,5 @@
 # Date Time and Platform
-`21 September 2024` `11.00 AM`  `Discord`
+`21 September 2024` `11.00 AM`  `Offline`
 # Meeting Chair and Note Taker
 `Tamjid Islam` `Farhan Ahammed Onu`
 # Information Updates/Reminders
