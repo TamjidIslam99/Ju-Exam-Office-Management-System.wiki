@@ -3,5 +3,5 @@
 # Attendees
 `Kamrul Hasan Nahid(KN)` `Md Abdullah Al Mamun(AM)` `Mahfuz Anam(MA)` `Mohammed Tamjid Islam(TI)` `Farhan Ahmed Onu(FO)` `Suraiya Mahmuda(SM)`
 # Decisions
-* We have made Database Schema using  for our project.
-* We have made Data Flow Diagram(DFD) using for our project.
+* We have made Database Schema using dbgiagram.io for our project.
+* We have made Data Flow Diagram(DFD) using dbgiagram.io for our project.
