@@ -1,3 +1,4 @@
+# Documentation Generator Tool: Sphinx
 
 ## What is Sphinx?
 
@@ -68,6 +69,18 @@ make html
 ```
 
 ---
+## Example
+## Sample Python Code: Even Number Check
+
+
+![code.jpg](:/e68c7a9c2ccb42b58913754e9f9baaf8)
+
+## Produced Documentation
+		
+![Documentation_output.jpg](:/ac8a31669c4646588194ad4e05c67a15)
+
+---
+
 ### Key Features of Sphinx documentation tools:
 
 - **Flexible Output Formats**: HTML, PDF, plain text, EPUB, TeX, manual pages, and more.
