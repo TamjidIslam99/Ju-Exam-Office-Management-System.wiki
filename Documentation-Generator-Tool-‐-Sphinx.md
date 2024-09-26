@@ -73,11 +73,11 @@ make html
 ## Sample Python Code: Even Number Check
 
 
-![code.jpg](:/e68c7a9c2ccb42b58913754e9f9baaf8)
+![code.jpg](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/code.jpg)
 
 ## Produced Documentation
 		
-![Documentation_output.jpg](:/ac8a31669c4646588194ad4e05c67a15)
+![Documentation_output.jpg](https://github.com/TamjidIslam99/Ju-Exam-Office-Management-System/blob/main/Resources/Images/Documentation_output.jpg)
 
 ---
 
