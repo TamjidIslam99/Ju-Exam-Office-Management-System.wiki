@@ -8,13 +8,9 @@
 # Decisions Needed
 * Assigning who will be exploring which Unit Testing Tool
 * Assigning who will be exploring which Integration Testing Tool
-
 # Actions
 
-|       Action                       |   Members         |   Deadline   |                 
-|------------------------------------|-------------------|--------------|
-| Documentation Tool: PDoc           |        AM         |  12-09-2024  |
-| Documentation Tool: Sphinx         |        KN         |  12-09-2024  |
-| Documentation Tool: MkDocs         |        SM         |  12-09-2024  |
-| Coding Standard 1                  |        MA,TI      |  12-09-2024  |
-| Coding Standard 2                  |        FO         |  12-09-2024  |
+| Action 1 (Unit Testing Tool) | Action 2 (Continuous Integration Testing Tool)  |    Members         |   Deadline   |                 
+|------------------------------|-------------------------------------------------|--------------------|--------------|
+|      PyTest , Unittest       |              Circle CI , Semaphore              |   MA, TI, SM       |  16-10-2024  |
+|      Nose2 , Hypothesis      |             Travis CI , GitLab CI/CD            |   KN, AM, FO       |  16-10-2024  |
