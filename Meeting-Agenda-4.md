@@ -1,5 +1,5 @@
 # Date Time and Platform
-`17 October 2024` `11.00 PM`  `Google Meet`
+`19 October 2024` `11.00 PM`  `Google Meet`
 # Meeting Chair and Note Taker
 `Mahfuz Anam` `Farhan Ahmed Onu` 
 # Information Updates/Reminders
