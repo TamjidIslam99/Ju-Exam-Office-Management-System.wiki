@@ -10,8 +10,9 @@
 ---
 
 #### Decisions
-
-1. **Feature Distribution**  
+1. **Daily Scrum Meeting Time**  
+   We will conduct meeting in every two days 11 pm in google meet.
+2. **Feature Distribution**  
    We discussed and assigned functionalities that need to be implemented in this sprint.
 
 2. **Coding Conventions, Architectural Pattern & Documentation**  
