@@ -52,9 +52,9 @@
 
 ---
 
-#### Action Items and Assignments
+#### Actions
 
-| **Action**                     | **Assigned Member**       | **Deadline** |
+| **User Story**                     | **Assigned Member**       | **Deadline** |
 |--------------------------------|---------------------------|--------------|
 | Publish Exam Schedule          | Abdullah Al Mamun         | 03-11-2024   |
 | Register for Upcoming Exam     | Kamrul Hasan Nahid        | 03-11-2024   |
