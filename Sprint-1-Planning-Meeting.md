@@ -32,7 +32,7 @@
      ```
      <functionality>-<DeveloperName>
      ```
-     **Example:** `MarksheetPublish-Tamjid`
+     **Example:** `ApplyForMarksheet-Tamjid`
 
 6. **Commit Message Convention**  
    - We established a standard for commit messages to ensure clarity and consistency. The format for commit messages is:
