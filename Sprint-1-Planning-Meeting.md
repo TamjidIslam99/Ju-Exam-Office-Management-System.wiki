@@ -56,12 +56,12 @@
 
 | **User Story**                     | **Assigned Member**       | **Deadline** |
 |--------------------------------|---------------------------|--------------|
-| Publish Exam Schedule          | Abdullah Al Mamun         | 03-11-2024   |
-| Register for Upcoming Exam     | Kamrul Hasan Nahid        | 03-11-2024   |
-| Publish Result                 | Farhan Ahmed Onu          | 03-11-2024   |
-| View Result                    | Mahfuz Anam               | 03-11-2024   |
-| Apply for Marksheet            | Mohammed Tamjid Islam     | 03-11-2024   |
-| Apply for Certificate          | Suraiya Mahmuda           | 03-11-2024   |
+| Publish Exam Schedule          | Abdullah Al Mamun         | 01-11-2024   |
+| Register for Upcoming Exam     | Kamrul Hasan Nahid        | 01-11-2024   |
+| Publish Result                 | Farhan Ahmed Onu          | 01-11-2024   |
+| View Result                    | Mahfuz Anam               | 01-11-2024   |
+| Apply for Marksheet            | Mohammed Tamjid Islam     | 01-11-2024   |
+| Apply for Certificate          | Suraiya Mahmuda           | 01-11-2024   |
 
 --- 
 
