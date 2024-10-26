@@ -27,5 +27,4 @@
 | **Mohammed Tamjid Islam (TI)**   | User story, Coding convention and other Tools review | Documentation on Architectural Pattern (MVT) | Figure out how to Implement               |
 | **Suraiya Mahmuda (SM)**         | User story, Toggl, and other tool reviews          | Documentation on Architectural Pattern (MVT) | Figure out how to Implement               |
 
----
 
