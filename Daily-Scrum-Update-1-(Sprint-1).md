@@ -25,6 +25,6 @@
 | **Farhan Ahmed Onu (FO)**        | Implementation Planning, Choosing between Bootstrap or Tailwind | Database model, Documentation          | Figure out how to Implement               |
 | **Mahfuz Anam (MA)**             | Coding Convention and other tools review           | Documentation on Architectural Pattern (MVT), Model build | Figure out how to Implement |
 | **Mohammed Tamjid Islam (TI)**   | User story, Coding convention and other Tools review | Documentation on Architectural Pattern (MVT) | Figure out how to Implement               |
-| **Suraiya Mahmuda (SM)**         | User story, Toggl, and other tool reviews          | Documentation on Architectural Pattern (MVT) | Figure out how to Implement               |
+| **Suraiya Mahmuda (SM)**         | User story, Toggl, and other Tools reviews          | Documentation on Architectural Pattern (MVT) | Figure out how to Implement               |
 
 
