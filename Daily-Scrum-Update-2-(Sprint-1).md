@@ -25,6 +25,6 @@
 | **Farhan Ahmed Onu (FO)**        | Created models that are necessary for my task.| No issues           | Will implement django app for publishing results.              |
 | **Mahfuz Anam (MA)**             | Created necessary models for the database of my specific task           | No issues  | Will implement my given function of our project |
 | **Mohammed Tamjid Islam (TI)**   | Create a Django project for our application, including all necessary models and setting up urls.py and views.py to connect the Django app seamlessly. | No issues | I will implement my function, incorporating essential elements such as connecting the database to the code.              |
-| **Suraiya Mahmuda (SM)**         |          |  |               |
+| **Suraiya Mahmuda (SM)**         | Created "certificate_list.html", "certificate_html" file for the user interface and also created necessary models.     | No issues | I will develop necessary logics (views.py) for implementing my specific task "apply for certificate". |
 
 
