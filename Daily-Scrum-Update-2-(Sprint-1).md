@@ -20,7 +20,7 @@
 
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
-| **Abdullah Al Mamun (AB)**       |                              |                 |             |
+| **Abdullah Al Mamun (AB)**       |Learned about the Django app and the github working methodes for Django   |No issues        | Will implement django app for publish exam schedule.            |
 | **Kamrul Hasan Nahid (KN)**      | Created “exam_list.html”, “register_exam.html” file for the user interface and also created necessary models for exam registration.| No issues | Will develop necessary logics (views.py) for implementing my specific task exam registration.               |
 | **Farhan Ahmed Onu (FO)**        | Created models that are necessary for my task.| No issues           | Will implement django app for publishing results.              |
 | **Mahfuz Anam (MA)**             | Created necessary models for the database of my specific task           | No issues  | Will implement my given function of our project |
