@@ -4,7 +4,7 @@
 
 ## 📅 Date, Time, and Platform
 - **Date:** 30 October, 2024  
-- **Time:** 10:00 PM - 10:15 PM  
+- **Time:** 09:00 PM - 09:15 PM  
 - **Platform:** Google Meet  
 
 ## ✍️ Editor
