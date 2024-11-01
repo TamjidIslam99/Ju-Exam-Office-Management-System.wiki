@@ -1,0 +1,28 @@
+# 📝 Meeting Summary
+
+---
+
+## 📅 Date, Time, and Platform
+- **Date:** 1 November, 2024  
+- **Time:** 09:30 PM - 09:45 PM  
+- **Platform:** Google Meet  
+
+## ✍️ Editor
+- **Md Abdullah Al Mamun (MA)**  
+
+## 🔄 Frequency & Meeting Length
+- **Frequency:** Every two days  
+- **Meeting Length:** 15 minutes  
+
+---
+
+## 📊 Daily Task Progress
+
+| Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
+|---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
+| **Abdullah Al Mamun (AB)**       |Implemented my functionalities, Documentation using Sphinx   |Facing issues with unit testing        | Will try to solve unit testing related issues and will do overall sprint meeting            |
+| **Kamrul Hasan Nahid (KN)**      | Implemented my functionalities, Documentation using Sphinx| Facing issues with unit testing   |Will try to solve unit testing related issues and will do overall sprint meeting               |
+| **Farhan Ahmed Onu (FO)**        | Implemented my functionalities, Documentation using Sphinx| Facing issues with unit testing       |Will try to solve unit testing related issues and will do overall sprint meeting |
+| **Mahfuz Anam (MA)**             | Implemented my functionalities, Documentation using Sphinx| Facing issues with unit testing   | Will try to solve unit testing related issues and will do overall sprint meeting  |
+| **Mohammed Tamjid Islam (TI)**   | Implemented my functionalities, Documentation using Sphinx | Facing issues with unit testing  | Will try to solve unit testing related issues and will do overall sprint meeting              |
+| **Suraiya Mahmuda (SM)**         | Implemented my functionalities, Documentation using Sphinx| Facing issues with unit testing |Will try to solve unit testing related issues and will do overall sprint meeting  |
