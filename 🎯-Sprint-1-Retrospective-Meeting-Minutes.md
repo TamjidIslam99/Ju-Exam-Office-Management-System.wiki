@@ -33,13 +33,12 @@
 
 ## 📊 Evaluation and Analysis
 
-| ✅ What Went Well                                                                                                  | ⚠️ What Went Wrong                                                                                       | 🔧 How Can We Improve                                                                                 |
-|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-|                                                            |                                                     |                                            |
-| "Register Upcoming Exam" feature implementation went well and completed successfully.                                          | Couldn't perform unit testing well on some modules.                            | Will improve unit testing on each module with more test cases.                                               |
-|   |                                                       |  |
-|          |                                              |                   |
-|                                                                                      |                                                                                     |                                                 |
+| 👤 Member Name | ✅ What Went Well                                                                                                  | ⚠️ What Went Wrong                                                                                       | 🔧 How Can We Improve                                                                                 |
+|----------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+|                |                              |                                                       |                                        |
+|       Kamrul Hasan Nahid(KN)         |   "Register Upcoming Exam" feature implementation went well and completed successfully.                                                                                                                |   Couldn't perform unit testing well on some modules.                                                                                                       |   Will improve unit testing on each module with more test cases.                                                                                                     |
+|                |                                                                                                                   |                                                                                                          |                                                                                                       |
+|                |                                                                                                                   |                                                                                                          |                                                                                                       |
 
 ---
 
