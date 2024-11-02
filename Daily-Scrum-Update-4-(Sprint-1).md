@@ -25,4 +25,4 @@
 | **Farhan Ahmed Onu (FO)**        | Implemented my functionalities, Documentation using Sphinx, Done unit testing| No issues    |Will try to Make the web pages prettier, Sprint retrospective meeting tomorrow  |
 | **Mahfuz Anam (MA)**             | Resolved models related issues, implemented my given functionalities, added documentation and performed unit testing of one module | No issues   | Sprint retrospective meeting tomorrow  |
 | **Mohammed Tamjid Islam (TI)**   | Implemented my functionalities, Documentation using Sphinx | Facing issues with unit testing  | Will try to solve unit testing related issues and will do overall sprint meeting              |
-| **Suraiya Mahmuda (SM)**         | Solved my models issues, implemented my functionalities and documentation using Sphinx| Facing issues with unit testing |Will try to solve unit testing related issues and will do overall sprint meeting  |
+| **Suraiya Mahmuda (SM)**         | Solved my models issues, implemented my functionalities and documentation using Sphinx| Facing issues with unit testing |Will try to solve unit testing related issues.  |
