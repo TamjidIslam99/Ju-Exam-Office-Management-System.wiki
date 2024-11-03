@@ -37,11 +37,15 @@
 |----------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 |                |                              |                                                       |                                        |
 |       Kamrul Hasan Nahid(KN)         |   "Register Upcoming Exam" feature implementation went well and completed successfully.                                                                                                                |   Couldn't perform unit testing well on some modules.                                                                                                       |   Will improve unit testing on each module with more test cases.                                                                                                     |
-|                |                                                                                                                   |                                                                                                          |                                                                                                       |
+|              Mahfuz Anam(MA)  | "View Result" feature has been implemented and completed successfully, Properly followed coding standard and architectural pattern and added documentation for all models.py and views.py modules successfully.                                                                                                                  |           Performed unit testing on only one module of views.py after struggling for a long time and didn't perform unit testing for rest of the modules.                           |       Will improve unit testing on each module with more test cases.                                                                                                |
 |                |                                                                                                                   |                                                                                                          |                                                                                                       |
 
 ---
 
 ## 📚 Learning Outcomes - What Have We Learnt?
-
-
+**We have learn how to**
+- Perform Unit Testing with test cases using PyTest
+- Use Toggl for time tracking of a specific task
+- Use Discord and Trello for effective discussion and task distribution
+- Apply coding standard and architectural pattern on project level code
+- Add documentation using Sphinx for better understanding of codes 
