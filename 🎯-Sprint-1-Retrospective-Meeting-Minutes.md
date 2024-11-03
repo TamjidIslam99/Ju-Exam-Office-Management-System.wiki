@@ -49,3 +49,4 @@
 - Use Discord and Trello for effective discussion and task distribution
 - Apply coding standard and architectural pattern on project level code
 - Add documentation using Sphinx for better understanding of codes 
+- Use GitHub and Git Wiki for version control and task-based documentation
