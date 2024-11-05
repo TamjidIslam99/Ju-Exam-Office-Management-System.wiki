@@ -21,7 +21,7 @@
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
 | **Abdullah Al Mamun (AB)**       |            |                  |                |
-| **Kamrul Hasan Nahid (KN)**      |  |  |                |
+| **Kamrul Hasan Nahid (KN)**      | Reviewed User Story and TTD, Created "Manage_Exam_Materials" app in our project and Created a seperated branch "ManageExamMaterials-Nahid". | No Issues |    Will Implement My Feature using TDD Approach.            |
 | **Farhan Ahmed Onu (FO)**        |  |           |                |
 | **Mahfuz Anam (MA)**             | User Story and TDD Review, Created app Remunerate Teachers, Built models            | No Issues | Figure out how to Implement |
 | **Mohammed Tamjid Islam (TI)**   |  |  |                |
