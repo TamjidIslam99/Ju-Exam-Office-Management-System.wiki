@@ -1,0 +1,30 @@
+# 📝 Meeting Summary
+
+---
+
+## 📅 Date, Time, and Platform
+- **Date:** 5 November, 2024  
+- **Time:** 10:10 PM - 10:25 PM  
+- **Platform:** Google Meet  
+
+## ✍️ Editor
+- **Mahfuz Anam (MA)**  
+
+## 🔄 Frequency & Meeting Length
+- **Frequency:** Every two days  
+- **Meeting Length:** 15 minutes  
+
+---
+
+## 📊 Daily Task Progress
+
+| Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
+|---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
+| **Abdullah Al Mamun (AB)**       |            |                  |                |
+| **Kamrul Hasan Nahid (KN)**      |  |  |                |
+| **Farhan Ahmed Onu (FO)**        |  |           |                |
+| **Mahfuz Anam (MA)**             | User Story and TDD Review, Created app Remunerate Teachers, Built models            | No Issues | Figure out how to Implement |
+| **Mohammed Tamjid Islam (TI)**   |  |  |                |
+| **Suraiya Mahmuda (SM)**         |           |  |                |
+
+
