@@ -25,6 +25,6 @@
 | **Farhan Ahmed Onu (FO)**        |  |           |                |
 | **Mahfuz Anam (MA)**             | User Story and TDD Review, Created app Remunerate Teachers, Built models            | No Issues | Figure out how to Implement |
 | **Mohammed Tamjid Islam (TI)**   |  |  |                |
-| **Suraiya Mahmuda (SM)**         |           |  |                |
+| **Suraiya Mahmuda (SM)**         | Revise my user story and TDD, created django app and branch.| No issues | I will try to implement my feature.               |
 
 
