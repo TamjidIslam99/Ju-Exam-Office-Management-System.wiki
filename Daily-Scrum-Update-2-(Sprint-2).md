@@ -21,7 +21,7 @@
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
 | **Abdullah Al Mamun (AB)**       |           |                  |                |
-| **Kamrul Hasan Nahid (KN)**      |  |  |                |
+| **Kamrul Hasan Nahid (KN)**      | Updated Model based on the features, designed few test cases which are initially failed. | Facing problem to design some test cases.                |Will implement Business logic(views.py) based on the test cases I designed. |
 | **Farhan Ahmed Onu (FO)**        | |           |               |
 | **Mahfuz Anam (MA)**             | Created Necessary templates for "Remunerate_Teachers" app, wrote test_views.py for generating test cases and performed unit testing without writing the views.py according to the TDD approach | All the tests failed | Will write views.py according to the need of test_views.py and add documentation using Sphinx |
 | **Mohammed Tamjid Islam (TI)**   |  | |                |
