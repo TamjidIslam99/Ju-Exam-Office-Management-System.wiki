@@ -1,0 +1,30 @@
+# 📝 Meeting Summary
+
+---
+
+## 📅 Date, Time, and Platform
+- **Date:** 7 November, 2024  
+- **Time:** 10:30 PM - 10:45 PM  
+- **Platform:** Google Meet  
+
+## ✍️ Editor
+- **Mahfuz Anam (MA)**  
+
+## 🔄 Frequency & Meeting Length
+- **Frequency:** Every two days  
+- **Meeting Length:** 15 minutes  
+
+---
+
+## 📊 Daily Task Progress
+
+| Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
+|---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
+| **Abdullah Al Mamun (AB)**       |           |                  |                |
+| **Kamrul Hasan Nahid (KN)**      |  |  |                |
+| **Farhan Ahmed Onu (FO)**        | |           |               |
+| **Mahfuz Anam (MA)**             | Created Necessary templates for "Remunerate_Teachers" app, wrote test_views.py for generating test cases and performed unit testing without writing the views.py according to the TDD approach | All the tests failed | Will write views.py according to the need of test_views.py and add documentation using Sphinx |
+| **Mohammed Tamjid Islam (TI)**   |  | |                |
+| **Suraiya Mahmuda (SM)**         | |  |              |
+
+
