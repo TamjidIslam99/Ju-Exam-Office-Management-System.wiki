@@ -22,7 +22,7 @@
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
 | **Abdullah Al Mamun (AB)**       |           |                  |                |
 | **Kamrul Hasan Nahid (KN)**      | Updated Model based on the features, designed few test cases which are initially failed. | Facing problem to design some test cases.                |Will implement Business logic(views.py) based on the test cases I designed. |
-| **Farhan Ahmed Onu (FO)**        | |           |               |
+| **Farhan Ahmed Onu (FO)**        |Implemented templates, made plannings for creating test cases | Facing Problems regarding models           |Will implement test cases and some view functions               |
 | **Mahfuz Anam (MA)**             | Created Necessary templates for "Remunerate_Teachers" app, wrote test_views.py for generating test cases and performed unit testing without writing the views.py according to the TDD approach (All the tests failed). | No issues found | Will write views.py according to the need of test_views.py and add documentation using Sphinx |
 | **Mohammed Tamjid Islam (TI)**   | Created some test cases based on my feature for following TDD approach.They are failed for not having the main code |Can't getting idea how to develop some test cases |       Will try to implement the all necessary things for sprint 2          |
 | **Suraiya Mahmuda (SM)**         | |  |              |
