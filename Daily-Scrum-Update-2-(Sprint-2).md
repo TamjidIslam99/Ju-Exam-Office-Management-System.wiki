@@ -25,6 +25,6 @@
 | **Farhan Ahmed Onu (FO)**        |Implemented templates, made plannings for creating test cases | Facing Problems regarding models           |Will implement test cases and some view functions               |
 | **Mahfuz Anam (MA)**             | Created Necessary templates for "Remunerate_Teachers" app, wrote test_views.py for generating test cases and performed unit testing without writing the views.py according to the TDD approach (All the tests failed). | No issues found | Will write views.py according to the need of test_views.py and add documentation using Sphinx |
 | **Mohammed Tamjid Islam (TI)**   | Created some test cases based on my feature for following TDD approach.They are failed for not having the main code |Can't getting idea how to develop some test cases |       Will try to implement the all necessary things for sprint 2          |
-| **Suraiya Mahmuda (SM)**         | |  |              |
+| **Suraiya Mahmuda (SM)**         | I made some test cases for my features following TDD aproach but still not working. | Facing problem with making appropiate test cases | I will solve my test cases uses and I will implement views.py according to my test cases             |
 
 
