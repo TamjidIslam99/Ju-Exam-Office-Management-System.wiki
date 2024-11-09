@@ -22,7 +22,7 @@
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
 | **Abdullah Al Mamun (AB)**       |   |         |             |
 | **Kamrul Hasan Nahid (KN)**      | In order to pass the test cases, I implemented business logic(views.py). Also created necessary templates for my task.   | Facing problem to pass some test cases.  |   Will try to pass all the test cases and after that will perform Integration Testing as everyone finish their task.             |
-| **Farhan Ahmed Onu (FO)**        | |  |               |
+| **Farhan Ahmed Onu (FO)**        | Made test cases and some views| No issues  |Will make views rest of the views while testing          |
 | **Mahfuz Anam (MA)**             | Wrote views.py according to the need of test_views.py and added documentation using Sphinx   | No issues found  | Preparing for Integration testing using Circle CI |
 | **Mohammed Tamjid Islam (TI)**   |  Implement the main feature and tests the previous test codes and all tests passed  | No Issues till now |  Will implement integration testing as soon as everyone complete their features            |
 | **Suraiya Mahmuda (SM)**         |   |  |    |
