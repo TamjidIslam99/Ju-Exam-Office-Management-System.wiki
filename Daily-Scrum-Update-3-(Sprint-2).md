@@ -24,5 +24,5 @@
 | **Kamrul Hasan Nahid (KN)**      |    |   |                |
 | **Farhan Ahmed Onu (FO)**        | |  |               |
 | **Mahfuz Anam (MA)**             | Wrote views.py according to the need of test_views.py and added documentation using Sphinx   | No issues found  | Preparing for Integration testing using Circle CI |
-| **Mohammed Tamjid Islam (TI)**   |    |  |              |
+| **Mohammed Tamjid Islam (TI)**   |  Implement the main feature and tests the previous test codes and all tests passed  | No Issues till now |  Will implement integration testing as soon as everyone compelete their features            |
 | **Suraiya Mahmuda (SM)**         |   |  |    |
