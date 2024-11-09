@@ -20,7 +20,7 @@
 
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
-| **Abdullah Al Mamun (AB)**       |           |                  |                |
+| **Abdullah Al Mamun (AB)**       |Trying to generate test case            |Facing problem to design test case                  |I want to creatre proper test case                |
 | **Kamrul Hasan Nahid (KN)**      | Updated Model based on the features, designed few test cases which are initially failed. | Facing problem to design some test cases.                |Will implement Business logic(views.py) based on the test cases I designed. |
 | **Farhan Ahmed Onu (FO)**        |Implemented templates, made plannings for creating test cases | Facing Problems regarding models           |Will implement test cases and some view functions               |
 | **Mahfuz Anam (MA)**             | Created Necessary templates for "Remunerate_Teachers" app, wrote test_views.py for generating test cases and performed unit testing without writing the views.py according to the TDD approach (All the tests failed). | No issues found | Will write views.py according to the need of test_views.py and add documentation using Sphinx |
