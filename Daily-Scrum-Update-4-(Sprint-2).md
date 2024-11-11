@@ -21,7 +21,7 @@
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
 | **Abdullah Al Mamun (AB)**       |   |         |             |
-| **Kamrul Hasan Nahid (KN)**      |    |   |                |
+| **Kamrul Hasan Nahid (KN)**      | Documentation of business logic(views.py) using sphinx tool, Passed some failed test cases.  | No issues right now  |      Will perform Integration testing using Circle CI.          |
 | **Farhan Ahmed Onu (FO)**        |   |    |          |
 | **Mahfuz Anam (MA)**             | Continuous Integration Testing Tool use review (CircleCI)   | No issues found  | Preparing for Integration testing using Circle CI |
 | **Mohammed Tamjid Islam (TI)**   |    |   |              |
