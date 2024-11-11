@@ -1,0 +1,28 @@
+# 📝 Meeting Summary
+
+---
+
+## 📅 Date, Time, and Platform
+- **Date:** 11 November, 2024  
+- **Time:** 11:10 PM - 11:25 PM  
+- **Platform:** Google Meet  
+
+## ✍️ Editor
+- **Mahfuz Anam (MA)**  
+
+## 🔄 Frequency & Meeting Length
+- **Frequency:** Every two days  
+- **Meeting Length:** 15 minutes  
+
+---
+
+## 📊 Daily Task Progress
+
+| Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
+|---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
+| **Abdullah Al Mamun (AB)**       |   |         |             |
+| **Kamrul Hasan Nahid (KN)**      |    |   |                |
+| **Farhan Ahmed Onu (FO)**        |   |    |          |
+| **Mahfuz Anam (MA)**             | Continuous Integration Testing Tool use review (CircleCI)   | No issues found  | Preparing for Integration testing using Circle CI |
+| **Mohammed Tamjid Islam (TI)**   |    |   |              |
+| **Suraiya Mahmuda (SM)**         |       |   |               |
