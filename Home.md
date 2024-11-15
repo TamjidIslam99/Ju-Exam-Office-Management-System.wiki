@@ -110,8 +110,3 @@ Department can give exam schedule to the exam office
   4.4 Manage Students Screen
   4.5 Manage Exams Screen
   4.6 Notification System
-
-
-  
-[[images/images.jpg]]
-[[Resources/Images/jucse.jpg]]
