@@ -8,17 +8,17 @@
 ---
 
 ### 👥 Meeting Chair and Note-taker
-- **Chair:** Mahfuz Anam (MA)
-- **Note-taker:** Kamrul Hasan Nahid (KN)
+- **Chair:** Farhan Ahmed Onu (FA)
+- **Note-taker:** Suraiya Mahmuda (SM)
 
 ---
 
 ### 📝 Attendees
 - **Abdullah Al Mamun(AB)**
 - **Kamrul Hasan Nahid(KN)**
-- **Farhan Ahmed Onu(FO)**
-- **Mahfuz Anam(MA)**
 - **Mohammed Tamjid Islam(TI)**
+- **Mahfuz Anam(MA)**
+- **Farhan Ahmed Onu(FO)**
 - **Suraiya Mahmuda(SM)**
 
 ---
@@ -35,10 +35,10 @@
 
 | 👤 Member Name | ✅ What Went Well                                                                                                  | ⚠️ What Went Wrong                                                                                       | 🔧 How Can We Improve                                                                                 |
 |----------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-|                                             |                                                       |                                        |
+|                |                              |                                                       |                                        |
 |       Kamrul Hasan Nahid(KN)         |   "Register Upcoming Exam" feature implementation went well and completed successfully.                                                                                                                |   Couldn't perform unit testing well on some modules.                                                                                                       |   Will improve unit testing on each module with more test cases.                                                                                                     |
 |              Mahfuz Anam(MA)  | "View Result" feature has been implemented and completed successfully, Properly followed coding standard and architectural pattern and added documentation for all models.py and views.py modules successfully.                                                                                                                  |           Performed unit testing on only one module of views.py after struggling for a long time and didn't perform unit testing for rest of the modules.                           |       Will improve unit testing on each module with more test cases.                                                                                                |
-|       Mohammed Tamjid Islam(TI)         |  I successfully completed the "Apply For Marksheet" feature. Performed Unit testing and documentation in it(models.py and views.py). I followed the coding standard determined by our team . | Performed unit testing in all module. But failed in one module| Will try to improve unit testing in future sprints                                                                                                          |
+|       Mohammed Tamjid Islam(TI)         |  I successfully completed the "Track Attendance" feature. Performed Unit testing and documentation in it(models.py and views.py). I followed the coding standard determined by our team . I have performed integration testing by creating a new branch named 'ci-test-branch' | Integration test report came failed as some test code were failed and due to some merge errors                                                                                                        |
 |       Farhan Ahmed Onu(FO)         |  I completed implementing the "Publish Result" feature. Performed Unit testing and documentation in it(models.py and views.py). I followed the coding standard determined by our team . | Had Problems testing a function involving databse| Will try to improve unit testing involving databases                                                                                                      |                                                                                                          |                                                                                                       
 |       Suraiya Mahmuda(SM)         |  I have completed implementing the "Apply For Certificate" feature. Performed documentation in it(models.py and views.py) and Unit testing in views.py. I followed the selected coding standard of our team. | Had problems in unit testing | Will try to improve unit testing                                                                                                     |                                                                                                          |  |                                                                                                       
 |       Md Abdullah Al Mamun(AB)         |  I have tried complete implementing the "Publish Exam Schedule" feature. Performed documentation in it(models.py and views.py) . I followed the selected coding standard of our team. | Had problems in unit testing and cant do it on time  | Will try to perform unit testing and will do it successfully                                                                                                     |                                                                                                          |   
