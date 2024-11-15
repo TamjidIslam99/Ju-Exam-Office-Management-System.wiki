@@ -47,9 +47,9 @@
 
 ## 📚 Learning Outcomes - What Have We Learnt?
 **We have learn how to**
-- Perform Unit Testing with test cases using PyTest
-- Use Toggl for time tracking of a specific task
-- Use Discord and Trello for effective discussion and task distribution
+- Learn how to develop test code and run them successfully
+- Now we can do proper time management than sprint 1
+- Can use Discord and Trello more effectively
 - Apply coding standard and architectural pattern on project level code
 - Add documentation using Sphinx for better understanding of codes 
 - Use GitHub and Git Wiki for version control and task-based documentation
