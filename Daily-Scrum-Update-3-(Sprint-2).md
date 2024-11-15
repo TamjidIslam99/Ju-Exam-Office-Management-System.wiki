@@ -20,7 +20,7 @@
 
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
-| **Abdullah Al Mamun (AB)**       |   |         |             |
+| **Abdullah Al Mamun (AB)**       | Created the test case  | All the  test case are failed        |    Try to create views.py that support the test cases         |
 | **Kamrul Hasan Nahid (KN)**      | In order to pass the test cases, I implemented business logic(views.py). Also created necessary templates for my task.   | Facing problem to pass some test cases.  |   Will try to pass all the test cases and after that will perform Integration Testing as everyone finish their task.             |
 | **Farhan Ahmed Onu (FO)**        | Made test cases and some views| No issues  |Will make views rest of the views while testing          |
 | **Mahfuz Anam (MA)**             | Wrote views.py according to the need of test_views.py and added documentation using Sphinx   | No issues found  | Preparing for Integration testing using Circle CI |
