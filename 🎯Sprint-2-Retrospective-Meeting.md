@@ -8,7 +8,7 @@
 ---
 
 ### 👥 Meeting Chair and Note-taker
-- **Chair:** Farhan Ahmed Onu (FA)
+- **Chair:** Farhan Ahmed Onu (FO)
 - **Note-taker:** Suraiya Mahmuda (SM)
 
 ---
