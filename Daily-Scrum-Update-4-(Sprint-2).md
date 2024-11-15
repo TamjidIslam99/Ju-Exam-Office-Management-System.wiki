@@ -20,7 +20,7 @@
 
 | Member(s)                       | What we did yesterday                               | Problems Faced                            | What we will do today                     |
 |---------------------------------|-----------------------------------------------------|-------------------------------------------|-------------------------------------------|
-| **Abdullah Al Mamun (AB)**       |   |         |             |
+| **Abdullah Al Mamun (AB)**       | Documentation on the functions of views.py   | Test cases are still failed        |  Try to update the views.py to pass the test case           |
 | **Kamrul Hasan Nahid (KN)**      | Documentation of business logic(views.py) using sphinx tool, Passed some failed test cases.  | No issues right now  |      Will perform Integration testing using Circle CI.          |
 | **Farhan Ahmed Onu (FO)**        |  Made Views and Unit testing,  Continuous Integration Testing Tool use review (CircleCI) | Necessary database models needed   | Create Database and test again,  Preparing for Integration testing using Circle CI |
 | **Mahfuz Anam (MA)**             | Continuous Integration Testing Tool use review (CircleCI)   | No issues found  | Preparing for Integration testing using Circle CI |
